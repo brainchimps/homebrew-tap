@@ -2,25 +2,25 @@
 cask "ghostdock" do
   binary "ghostdock", target: "gdock"
 
-  version "0.82.0"
+  version "0.83.0"
 
   on_macos do
     on_arm do
-      sha256 "0acce59b12f27c48caedf799abdcf2518666bf5d7474d6e3ce52950f72bb9154"
+      sha256 "c40f7545783b81b2835ad67bdda6109dad4d6fe3ce96607a380cb6314296a48b"
       url "https://github.com/brainchimps/ghostdock-cli/releases/download/v#{version}/ghostdock_#{version}_darwin_arm64.tar.gz"
     end
     on_intel do
-      sha256 "d0e70b4cb09dd823ae396e78239b5945bb60582bfc16811f1aaee62f601183dd"
+      sha256 "d3a8137d3c7e57caa6725b34e72059c61e44e01584c2027406fff3f2151be8d3"
       url "https://github.com/brainchimps/ghostdock-cli/releases/download/v#{version}/ghostdock_#{version}_darwin_amd64.tar.gz"
     end
   end
   on_linux do
     on_arm do
-      sha256 "10c169d8bd7badaf757d0ac20d4d090e5628d16d35ca8ed692b0a75159ea9bc9"
+      sha256 "76523420dbf569686c4fd15bdf3fd56a2b527d1146ae003205eb98b3e59dba64"
       url "https://github.com/brainchimps/ghostdock-cli/releases/download/v#{version}/ghostdock_#{version}_linux_arm64.tar.gz"
     end
     on_intel do
-      sha256 "1fd8c8a4f1e47651cc1a9df24f9eb8e39a8114e812553e9accc6176bfa567d98"
+      sha256 "1f701629fa5df435282f3a4781318aa91187969befa589a4cbc2f847424c2bf3"
       url "https://github.com/brainchimps/ghostdock-cli/releases/download/v#{version}/ghostdock_#{version}_linux_amd64.tar.gz"
     end
   end
